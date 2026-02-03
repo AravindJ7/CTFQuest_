@@ -1,0 +1,7 @@
+Deception Maze
+
+A single PNG image is all you are given.
+At first glance, it looks completely normal… but this file hides more than it shows.
+
+Your task is to carefully analyze the image and uncover the real flag.
+hint: form a phrase from the flags
